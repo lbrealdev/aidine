@@ -37,6 +37,11 @@ Notes on coding agents, LLMs, and MCP.
         - [Jev](llm/decisions/jev.md)
         - [Laya](llm/decisions/laya.md)
     - [Hugging Face](llm/huggingface/README.md)
+    - [Tokenizers](llm/tokenizers/README.md)
+        - [Fundamentals](llm/tokenizers/fundamentals.md)
+        - [Runtimes](llm/tokenizers/runtimes.md)
+        - [AVX2 Optimization](llm/tokenizers/avx2-optimization.md)
+        - [Benchmarking](llm/tokenizers/benchmarking.md)
 
 ### MCP
 
